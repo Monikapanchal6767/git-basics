@@ -1,2 +1,2 @@
 # git-basics
-Learning  Github from scrach this is my firat repository
+Learning  Github from scrach this is my first repository
